@@ -1,0 +1,81 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: black;
+}
+.todo-box{
+    background-color: #ffffff93;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.todo-input {
+  padding: 0px 0px 20px 0px;
+}
+.todo-input input {
+  padding: 10px 5px;
+  background-color: rgb(69, 69, 69);
+  border-radius: 5px;
+  width: 250px;
+  border: none;
+  color: #fff;
+}
+.todo-input input:focus {
+  outline: none;
+}
+.todo-input .add {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: green;
+  color: #fff;
+}
+
+.todo-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  align-items: center;
+  border-bottom: 1px solid gray;
+}
+.todo-list li .todobtns {
+  display: flex;
+  gap: 10px;
+}
+.todo-list li .todobtns .delete {
+  background-color: rgb(193, 3, 3);
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+.todo-list li .todobtns .edit {
+  background-color: green;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+.delete-all {
+  background-color: rgb(193, 3, 3);
+  padding: 10px 30px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
