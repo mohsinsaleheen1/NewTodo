@@ -8,24 +8,24 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: black;
 }
-.todo-box{
-    background-color: #ffffff93;
-    padding: 20px;
-    border-radius: 10px;
-    text-align: center;
+.todo-box {
+  background-color: #fff;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
 }
 .todo-input {
   padding: 0px 0px 20px 0px;
 }
 .todo-input input {
   padding: 10px 5px;
-  background-color: rgb(69, 69, 69);
+  background-color: rgb(217, 217, 217);
   border-radius: 5px;
   width: 250px;
   border: none;
-  color: #fff;
+  color: #000000;
 }
 .todo-input input:focus {
   outline: none;
@@ -36,7 +36,7 @@ body {
   border: none;
   cursor: pointer;
   font-size: 14px;
-  background-color: green;
+  background-color: rgb(2, 208, 2);
   color: #fff;
 }
 
@@ -51,6 +51,20 @@ body {
   display: flex;
   gap: 10px;
 }
+.todo-list img{
+  width: 300px;
+  height: 200px;
+}
+.empty{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.empty h1{
+  font-size: 30px;
+  color: gray;
+}
 .todo-list li .todobtns .delete {
   background-color: rgb(193, 3, 3);
   padding: 5px 10px;
@@ -61,7 +75,7 @@ body {
   cursor: pointer;
 }
 .todo-list li .todobtns .edit {
-  background-color: green;
+  background-color: rgb(2, 208, 2);
   padding: 5px 10px;
   border-radius: 5px;
   color: #fff;

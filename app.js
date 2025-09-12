@@ -1,10 +1,11 @@
 let inputText = document.getElementById("inputText");
 let addBtn = document.getElementById("add");
 function add() {
-    if(inputText.value === ""){
+    if(inputText.value == ""){
         addBtn.disabled = true;
     }else{
-  let todoList = document.getElementById("todo-list");
+      let todoList = document.getElementById("todo-list");
+      let empty = document.getElementById("empty").style.display="none";
   let listItem = document.createElement("li");
   todoList.appendChild(listItem);
   let todoText = document.createElement("p");
